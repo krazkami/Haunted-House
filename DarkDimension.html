@@ -1,0 +1,26 @@
+<html>
+    <head></head>
+
+    <body>
+        inventory: <hr>
+        <table>
+            <tr>
+                <th> &#128123; </th>
+                <th> &#128156; </th>
+                <th> &#128326; </th>
+
+            </tr>
+            <tr>
+                <td id='danger'>0</td>
+                <td id='hp'>0</td>
+                <td id='ap'>0</td>
+            </tr>
+        </table>
+        <script>
+            var queryString = new URLSearchParams(location.search);
+            danger.innerText = queryString.get("danger");
+            hp.innerText = queryString.get("hp");
+            ap.innerText = queryString.get("ap");
+        </script>
+    </body>
+<html>
