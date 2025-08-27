@@ -6,10 +6,29 @@
     <body>
         <h1>Story Introduction</h1>
         <hr>
-        <img src = 'assets/carbreaks.png' width="600">
-        <p><i>Hello traveler. It's getting dark to fix your car.Find a shelter.   </p>
+        <img src = 'assets/carbreakdown.png' width="900">
+        <p><i>Hello traveler. It's getting dark to fix your car.Find a shelter.</p>
         <h4>
-            <a href='Hauntedhouse.html'>Find shelter to stay the night</a>
+            <a href='Forest.html' >Find shelter to stay the night.</a>
         </h4>
+        <h4>
+            <a href=# onclick='die()'>stay in the car and wait.</a>
+        </h4>
+        <h4>
+            <a href='trunk.html?danger=0&hp=1&ap=1&screw=1'>Search the car trunk.</a>
+        </h4>
+        <hr>
     </body>
+    <script>
+        function die(){
+            document.body.innerHTML=(
+                `<h1>You Die</h1>
+                <img src="assets/bear.gif" width="800"/>
+                <p>A giant Bear breaks in your car and eats you.</p>
+                <a href="index.html"><h4> Game Over </h4></a>
+                <audio autoplay>
+                </audio>`
+            );
+        }
+    </script>
 <html>
